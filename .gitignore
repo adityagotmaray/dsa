@@ -1,0 +1,15 @@
+# Ignore compiled C++ executables and object files
+*.exe
+*.out
+*.o
+
+# Ignore Node/Web dependencies and build outputs
+node_modules/
+dist/
+
+# Ignore environment variables and secrets
+.env
+
+# Ignore OS and editor files
+.DS_Store
+.vscode/
