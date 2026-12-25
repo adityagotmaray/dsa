@@ -14,3 +14,6 @@ int main(){
     fun(1,n);
     return 0;
 }
+
+
+//TC= O(n)
